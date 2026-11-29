@@ -1,0 +1,28 @@
+:root { --ink:#202020; --grey:#666; --burgundy:#4A0E1A; --wall:#F6F3EE; --rule:#E8E8E8; --bg:#fff; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--bg); color:var(--ink); font:18px/1.6 "Source Sans 3", -apple-system, system-ui, sans-serif; }
+a { color:var(--burgundy); }
+.wrap { max-width:880px; margin:0 auto; padding:0 20px; }
+header.top { border-bottom:1px solid var(--rule); }
+header.top .wrap { display:flex; align-items:center; gap:12px; height:68px; }
+header.top img { width:36px; height:36px; border-radius:8px; }
+header.top .brand { font-family:"Cormorant Garamond", serif; font-weight:600; font-size:26px; text-decoration:none; color:var(--ink); }
+header.top nav { margin-left:auto; display:flex; gap:20px; font-size:16px; }
+header.top nav a { text-decoration:none; color:var(--grey); }
+h1, h2 { font-family:"Cormorant Garamond", serif; font-weight:600; line-height:1.1; }
+h1 { font-size:clamp(40px, 7vw, 64px); margin:48px 0 12px; }
+h2 { font-size:30px; margin:40px 0 10px; }
+h3 { font-size:18px; margin:24px 0 4px; }
+p, li { color:#333; }
+p + p { margin-top:12px; }
+ul { padding-left:22px; margin-top:8px; }
+.lead { font-size:21px; color:var(--grey); max-width:620px; }
+.hero { background:var(--wall); margin-top:40px; }
+.hero img { width:100%; display:block; }
+.shots { display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; margin:40px 0; }
+.shots img { width:100%; border-radius:14px; box-shadow:0 8px 30px rgba(0,0,0,.12); }
+.cta { display:inline-block; margin-top:24px; background:var(--burgundy); color:#fff; padding:14px 28px; text-decoration:none; font-weight:600; }
+.meta { font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--grey); }
+footer { border-top:1px solid var(--rule); margin-top:64px; padding:28px 0 48px; font-size:15px; color:var(--grey); }
+footer a { color:var(--grey); margin-right:18px; }
+@media (max-width:600px) { .shots { grid-template-columns:1fr 1fr; } .shots img:last-child { display:none; } header.top nav { gap:14px; } }
